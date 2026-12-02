@@ -1,582 +1,421 @@
-
 <!DOCTYPE html>
-<html lang="ro" class="scroll-smooth">
+<html lang="ro">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nexus AI Studio — Site-uri Rapide & Google Maps pentru Afaceri Locale</title>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    }
-                }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexus AI Studio — Pagini Web &amp; Google Maps pentru Afaceri Locale</title>
+  <meta name="description" content="Pagini web rapide pe mobil și configurare Google Maps pentru afaceri locale. Livrare în 24-48 de ore, prețuri transparente." />
+
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WWH8LCMJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              400: '#818cf8',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca'
             }
+          }
         }
-    </script>
+      }
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
 </head>
-<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-indigo-500 selection:text-white">
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-brand-500 selection:text-white">
 
-    <!-- 1. STICKY TOP HEADER -->
-    <header class="sticky top-0 z-50 bg-slate-950/90 backdrop-blur-md border-b border-slate-800/80 shadow-lg">
-        <div class="max-w-6xl mx-auto px-4 py-3.5 flex items-center justify-between gap-4">
-            <!-- Branding Nexus AI Studio -->
-            <a href="#" class="flex items-center gap-2.5 group">
-                <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-500 to-emerald-400 p-[1px] shadow-md shadow-indigo-500/20">
-                    <div class="w-full h-full bg-slate-950 rounded-[11px] flex items-center justify-center font-black text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-emerald-400 text-lg">
-                        N
-                    </div>
-                </div>
-                <div class="flex flex-col">
-                    <span class="font-extrabold text-base sm:text-lg tracking-tight text-white leading-none">
-                        Nexus <span class="text-indigo-400">AI</span> Studio
-                    </span>
-                    <span class="text-[10px] sm:text-xs text-slate-400 font-medium tracking-wide">Web & Local Growth</span>
-                </div>
-            </a>
-
-            <!-- Navigație Desktop -->
-            <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
-                <a href="#pachete" class="hover:text-white transition">Pachete & Prețuri</a>
-                <a href="#avantaje" class="hover:text-white transition">De ce noi</a>
-                <a href="#proces" class="hover:text-white transition">Cum funcționează</a>
-            </nav>
-
-            <!-- Buton CTA Rapid -->
-            <a href="#contact" class="inline-flex items-center gap-2 bg-indigo-600 hover:bg-indigo-500 active:scale-95 text-white font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition shadow-md shadow-indigo-600/25 shrink-0">
-                <span>Cere ofertă / Contact</span>
-                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 hidden sm:inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                    <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
-                </svg>
-            </a>
+  <!-- Bara de navigare -->
+  <header class="sticky top-0 z-40 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur">
+    <div class="mx-auto flex max-w-5xl items-center justify-between px-4 py-3 sm:px-6">
+      <a href="#top" class="flex items-center gap-2.5">
+        <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-brand-500 to-cyan-500 text-base font-extrabold text-white shadow-lg shadow-brand-600/20">
+          N
+        </span>
+        <div>
+          <span class="block text-sm font-bold tracking-tight text-white sm:text-base">Nexus AI Studio</span>
+          <span class="block text-[11px] text-slate-400">Web &amp; Local Growth</span>
         </div>
-    </header>
+      </a>
 
-    <!-- 2. HERO SECTION -->
-    <section class="relative overflow-hidden pt-12 pb-16 sm:pt-20 sm:pb-24 px-4 border-b border-slate-800/80">
-        <!-- Accent vizual discret pe fundal -->
-        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-indigo-600/15 blur-[120px] rounded-full pointer-events-none"></div>
+      <div class="flex items-center gap-2 sm:gap-3">
+        <a href="#pachete" class="hidden rounded-lg px-3 py-2 text-sm font-medium text-slate-300 transition hover:bg-slate-900 hover:text-white sm:inline-block">
+          Pachete
+        </a>
+        <a href="#contact" class="rounded-xl bg-brand-600 px-3.5 py-2 text-xs font-semibold text-white shadow-md shadow-brand-600/25 transition hover:bg-brand-500 sm:px-4 sm:text-sm">
+          Cere ofertă / Contact
+        </a>
+      </div>
+    </div>
+  </header>
 
-        <div class="max-w-4xl mx-auto text-center relative z-10">
-            <!-- Badge -->
-            <div class="inline-flex items-center gap-2 bg-slate-900 border border-slate-800 text-emerald-400 text-xs sm:text-sm font-semibold px-4 py-1.5 rounded-full mb-6 shadow-sm">
-                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                <span>Livrare în 24–48 de ore • Optimizat 100% pentru mobil</span>
+  <main id="top">
+    <!-- Hero -->
+    <section class="relative overflow-hidden border-b border-slate-800/70 bg-gradient-to-b from-slate-900 via-slate-950 to-slate-950 px-4 py-14 sm:px-6 sm:py-20">
+      <div class="pointer-events-none absolute -top-24 left-1/2 h-72 w-72 -translate-x-1/2 rounded-full bg-brand-600/20 blur-3xl"></div>
+
+      <div class="relative mx-auto max-w-3xl text-center">
+        <div class="mb-4 inline-flex items-center gap-2 rounded-full border border-brand-500/30 bg-brand-500/10 px-3.5 py-1 text-xs font-medium text-brand-400">
+          <span>Livrare rapidă în 24–48 de ore</span>
+          <span>•</span>
+          <span>Optimizat 100% pentru mobil</span>
+        </div>
+
+        <h1 class="text-3xl font-extrabold tracking-tight text-white sm:text-5xl sm:leading-tight">
+          Transformăm căutările locale în clienți reali pentru afacerea ta
+        </h1>
+
+        <p class="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
+          Construim pagini de prezentare rapide, clare pe telefon și profiluri Google Maps bine configurate pentru firme locale care vor mai multe apeluri și programări, fără bătaie de cap tehnică.
+        </p>
+
+        <div class="mt-8 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center">
+          <a href="#pachete" class="inline-flex items-center justify-center rounded-xl bg-brand-600 px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-brand-600/25 transition hover:bg-brand-500">
+            Vezi pachetele &amp; prețurile
+          </a>
+          <a href="#contact" class="inline-flex items-center justify-center rounded-xl border border-slate-700 bg-slate-900/90 px-6 py-3.5 text-sm font-semibold text-slate-200 transition hover:border-slate-500 hover:bg-slate-800">
+            Solicită o mostră gratuită
+          </a>
+        </div>
+
+        <div class="mt-10 grid grid-cols-3 gap-3 rounded-2xl border border-slate-800/80 bg-slate-900/50 p-4 text-center sm:gap-6">
+          <div>
+            <p class="text-lg font-bold text-white sm:text-2xl">24–48h</p>
+            <p class="mt-0.5 text-[11px] text-slate-400 sm:text-xs">Timp mediu de livrare</p>
+          </div>
+          <div class="border-x border-slate-800">
+            <p class="text-lg font-bold text-white sm:text-2xl">Mobil-first</p>
+            <p class="mt-0.5 text-[11px] text-slate-400 sm:text-xs">Butoane apel &amp; hartă</p>
+          </div>
+          <div>
+            <p class="text-lg font-bold text-white sm:text-2xl">Fără abonament</p>
+            <p class="mt-0.5 text-[11px] text-slate-400 sm:text-xs">Plătești doar ce alegi</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cui ne adresăm -->
+    <section class="border-b border-slate-800/70 px-4 py-12 sm:px-6">
+      <div class="mx-auto max-w-5xl">
+        <div class="text-center">
+          <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Potrivit pentru afaceri locale care vor rezultate rapide</h2>
+          <p class="mt-2 text-sm text-slate-400 sm:text-base">Când un client caută pe telefon în zona ta, trebuie să găsească rapid ce faci, unde ești și cum te sună.</p>
+        </div>
+
+        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5">
+            <h3 class="font-semibold text-white">Auto, Vulcanizare &amp; Tractări</h3>
+            <p class="mt-1.5 text-sm text-slate-400">Servicii, tarife orientative, program și buton direct de apel pentru șoferii aflați în drum.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5">
+            <h3 class="font-semibold text-white">Saloane, Frizerii &amp; Estetică</h3>
+            <p class="mt-1.5 text-sm text-slate-400">Listă clară de servicii, galerie foto și acces rapid la telefon sau mesaj pentru programări.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5">
+            <h3 class="font-semibold text-white">Instalatori, Electricieni &amp; Meșteri</h3>
+            <p class="mt-1.5 text-sm text-slate-400">Prezentare clară a lucrărilor efectuate, zonă de acoperire și contact imediat pe mobil.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5">
+            <h3 class="font-semibold text-white">Cabinete, Pensiuni &amp; Servicii</h3>
+            <p class="mt-1.5 text-sm text-slate-400">Informații esențiale structurate curat, locație pe hartă și vizibilitate mai bună pe Google.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pachete -->
+    <section id="pachete" class="border-b border-slate-800/70 px-4 py-14 sm:px-6 sm:py-16">
+      <div class="mx-auto max-w-5xl">
+        <div class="text-center">
+          <span class="text-xs font-semibold uppercase tracking-wider text-brand-400">Oferte clare</span>
+          <h2 class="mt-1 text-2xl font-bold tracking-tight text-white sm:text-3xl">Pachete de servicii</h2>
+          <p class="mt-2 text-sm text-slate-400 sm:text-base">Alege varianta potrivită etapei în care se află afacerea ta.</p>
+        </div>
+
+        <div class="mt-10 grid gap-6 lg:grid-cols-3">
+          <!-- Pachet 1 -->
+          <div class="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/70 p-6">
+            <div>
+              <div class="flex items-center justify-between">
+                <h3 class="text-lg font-bold text-white">Start Local</h3>
+                <span class="rounded-full bg-slate-800 px-2.5 py-1 text-xs font-medium text-slate-300">24 ore</span>
+              </div>
+              <p class="mt-2 text-sm text-slate-400">Ideal pentru a intra rapid online și pe Google Maps cu o pagină clară pe telefon.</p>
+              <div class="mt-5 flex items-baseline gap-1">
+                <span class="text-3xl font-extrabold text-white">500 lei</span>
+                <span class="text-xs text-slate-400">/ proiect</span>
+              </div>
+
+              <ul class="mt-6 space-y-2.5 text-sm text-slate-300">
+                <li>• Pagină de prezentare mobil-first (1 pagină)</li>
+                <li>• Buton direct de apel telefonic &amp; contact</li>
+                <li>• Listă servicii &amp; tarife orientative</li>
+                <li>• Configurare / optimizare profil Google Maps</li>
+              </ul>
             </div>
 
-            <!-- Titlu Principal -->
-            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.15] mb-6">
-                Transformă căutările de pe telefon în <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-sky-400 to-emerald-400">apeluri și clienți reali</span> pentru afacerea ta.
-            </h1>
+            <button
+              type="button"
+              data-select-package="Start Local (500 lei)"
+              class="mt-8 w-full rounded-xl border border-slate-700 bg-slate-800 px-4 py-3 text-sm font-semibold text-white transition hover:border-brand-500 hover:bg-brand-600"
+            >
+              Alege Start Local
+            </button>
+          </div>
 
-            <!-- Subtitlu -->
-            <p class="text-slate-300 text-base sm:text-xl max-w-2xl mx-auto leading-relaxed mb-9">
-                Construim pagini web moderne, ultra-rapide pe mobil și optimizăm profilul tău pe <strong class="text-white">Google Maps</strong>, astfel încât clienții din orașul tău să te găsească primii și să te sune dintr-un singur click.
+          <!-- Pachet 2 -->
+          <div class="relative flex flex-col justify-between rounded-2xl border-2 border-brand-500 bg-slate-900 p-6 shadow-xl shadow-brand-600/10">
+            <div>
+              <div class="flex items-center justify-between">
+                <h3 class="text-lg font-bold text-white">Business Complet</h3>
+                <span class="rounded-full bg-brand-500/20 px-2.5 py-1 text-xs font-semibold text-brand-400">Recomandat</span>
+              </div>
+              <p class="mt-2 text-sm text-slate-400">Pentru firmele care vor o prezentare mai detaliată, secțiuni complete și domeniu propriu.</p>
+              <div class="mt-5 flex items-baseline gap-1">
+                <span class="text-3xl font-extrabold text-white">950 lei</span>
+                <span class="text-xs text-slate-400">/ proiect</span>
+              </div>
+
+              <ul class="mt-6 space-y-2.5 text-sm text-slate-200">
+                <li>• Tot ce este inclus în pachetul Start Local</li>
+                <li>• Secțiuni extinse: servicii, galerie, întrebări frecvente</li>
+                <li>• Optimizare SEO locală de bază &amp; structură curată</li>
+                <li>• Conectare domeniu propriu (.ro / .com)</li>
+              </ul>
+            </div>
+
+            <button
+              type="button"
+              data-select-package="Business Complet (950 lei)"
+              class="mt-8 w-full rounded-xl bg-brand-600 px-4 py-3 text-sm font-semibold text-white shadow-md shadow-brand-600/25 transition hover:bg-brand-500"
+            >
+              Alege Business Complet
+            </button>
+          </div>
+
+          <!-- Pachet 3 -->
+          <div class="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/70 p-6">
+            <div>
+              <div class="flex items-center justify-between">
+                <h3 class="text-lg font-bold text-white">Mentenanță &amp; Update</h3>
+                <span class="rounded-full bg-slate-800 px-2.5 py-1 text-xs font-medium text-slate-300">Lunar</span>
+              </div>
+              <p class="mt-2 text-sm text-slate-400">Pentru actualizări periodice de prețuri, poze, oferte și informații pe pagină și hartă.</p>
+              <div class="mt-5 flex items-baseline gap-1">
+                <span class="text-3xl font-extrabold text-white">120 lei</span>
+                <span class="text-xs text-slate-400">/ lună</span>
+              </div>
+
+              <ul class="mt-6 space-y-2.5 text-sm text-slate-300">
+                <li>• Modificări lunare de texte, tarife și poze</li>
+                <li>• Verificare funcționare și actualizări punctuale</li>
+                <li>• Sprijin la menținerea datelor la zi pe Google Maps</li>
+                <li>• Fără perioadă minimă blocantă</li>
+              </ul>
+            </div>
+
+            <button
+              type="button"
+              data-select-package="Mentenanta & Update (120 lei/luna)"
+              class="mt-8 w-full rounded-xl border border-slate-700 bg-slate-800 px-4 py-3 text-sm font-semibold text-white transition hover:border-brand-500 hover:bg-brand-600"
+            >
+              Alege Mentenanță
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Formular -->
+    <section id="contact" class="px-4 py-14 sm:px-6 sm:py-16">
+      <div class="mx-auto max-w-3xl">
+        <div class="rounded-3xl border border-slate-800 bg-slate-900/80 p-6 sm:p-8">
+          <div class="text-center">
+            <span class="text-xs font-semibold uppercase tracking-wider text-brand-400">Contact direct</span>
+            <h2 class="mt-1 text-2xl font-bold tracking-tight text-white sm:text-3xl">Cere o ofertă sau o mostră</h2>
+            <p class="mt-2 text-sm text-slate-400">
+              Completează câmpurile de mai jos pentru a deschide emailul pregătit către
+              <span class="font-semibold text-slate-200">contact@nexusaistudio.ro</span>
             </p>
+          </div>
 
-            <!-- Butoane CTA Hero (mailto fara diacritice pentru compatibilitate perfecta pe Yahoo Mail / Android) -->
-            <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 max-w-lg mx-auto">
-                <a href="#pachete" class="flex-1 inline-flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-500 active:scale-[0.98] text-white font-bold text-base py-4 px-6 rounded-2xl shadow-lg shadow-indigo-600/30 transition">
-                    <span>Vezi Pachetele & Prețurile</span>
-                </a>
-                <a href="mailto:contact@nexusaistudio.ro?subject=Solicitare%20mostra%20gratuita%20site%20web%20-%20Nexus%20AI%20Studio&body=Buna%20ziua%2C%0A%0AAs%20dori%20o%20mostra%20gratuita%20pentru%20afacerea%20mea%3A%0A-%20Nume%20firma%3A%20%0A-%20Oras%3A%20%0A-%20Domeniu%20de%20activitate%3A%20%0A%0AMultumesc!" class="flex-1 inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 border border-slate-700 active:scale-[0.98] text-white font-semibold text-base py-4 px-6 rounded-2xl transition">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-emerald-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-                    </svg>
-                    <span>Cere o mostră gratuită</span>
-                </a>
-            </div>
-
-            <!-- Bară scurtă de metrici / încredere -->
-            <div class="mt-12 pt-8 border-t border-slate-800/80 grid grid-cols-3 gap-4 max-w-2xl mx-auto text-center">
-                <div>
-                    <p class="text-xl sm:text-2xl font-extrabold text-white">24–48h</p>
-                    <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Timp mediu de execuție</p>
-                </div>
-                <div>
-                    <p class="text-xl sm:text-2xl font-extrabold text-emerald-400">100%</p>
-                    <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Optimizat pentru mobil</p>
-                </div>
-                <div>
-                    <p class="text-xl sm:text-2xl font-extrabold text-indigo-400">0 lei</p>
-                    <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Pentru demo înainte de plată</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 3. PACHETE DE SERVICII (3 NIVELURI TRANSPARENTE) -->
-    <section id="pachete" class="py-16 sm:py-20 px-4">
-        <div class="max-w-6xl mx-auto">
-            <div class="text-center max-w-2xl mx-auto mb-12">
-                <span class="text-indigo-400 font-bold text-xs uppercase tracking-widest">Ofertă Transparentă</span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Pachete gândite pentru afaceri locale</h2>
-                <p class="text-slate-400 text-sm sm:text-base mt-3">
-                    Fără abonamente obligatorii ascunse și fără luni de așteptare. Plătești o singură dată pentru realizarea site-ului și îl ai gata de lucru.
-                </p>
-            </div>
-
-            <!-- Grid Carduri Pachete -->
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
-
-                <!-- Pachet 1: Start Local (Rapid) -->
-                <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-8 flex flex-col justify-between hover:border-slate-700 transition">
-                    <div>
-                        <div class="flex items-center justify-between gap-2 mb-4">
-                            <span class="bg-slate-800 text-slate-300 text-xs font-bold px-3 py-1 rounded-full">Livrare în 24h</span>
-                        </div>
-                        <h3 class="text-2xl font-extrabold text-white">Start Local (Rapid)</h3>
-                        <p class="text-slate-400 text-sm mt-1">Ideal pentru meseriași, service-uri, saloane și servicii rapide.</p>
-
-                        <div class="my-6 pb-6 border-b border-slate-800">
-                            <div class="flex items-baseline gap-2">
-                                <span class="text-3xl sm:text-4xl font-black text-white">500</span>
-                                <span class="text-slate-400 font-semibold">lei (plată unică)</span>
-                            </div>
-                        </div>
-
-                        <ul class="space-y-3.5 text-sm text-slate-300 mb-8">
-                            <li class="flex items-start gap-3">
-                                <span class="text-emerald-400 font-bold mt-0.5">✓</span>
-                                <span><strong>Pagină de prezentare pe 1 ecran</strong> (design mobil-first, încărcare instantă)</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <span class="text-emerald-400 font-bold mt-0.5">✓</span>
-                                <span>Butoane directe <strong>Sună acum</strong> și <strong>Mesaj WhatsApp</strong> dintr-un click</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <span class="text-emerald-400 font-bold mt-0.5">✓</span>
-                                <span>Listă clară de servicii, prețuri orientative și program</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <span class="text-emerald-400 font-bold mt-0.5">✓</span>
-                                <span>Configurare & optimizare profil <strong>Google Business (Maps)</strong></span>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <button onclick="selectPackage('Start Local')" class="w-full py-3.5 px-5 rounded-2xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-sm transition cursor-pointer">
-                        Alege Start Local →
-                    </button>
-                </div>
-
-                <!-- Pachet 2: Business Complet (Recomandat) -->
-                <div class="bg-gradient-to-b from-indigo-950/70 to-slate-900 border-2 border-indigo-500 rounded-3xl p-6 sm:p-8 flex flex-col justify-between relative shadow-2xl shadow-indigo-500/10">
-                    <!-- Badge Recomandat -->
-                    <div class="absolute -top-3.5 right-6 bg-gradient-to-r from-indigo-500 to-emerald-400 text-slate-950 text-xs font-black uppercase tracking-wider px-3.5 py-1 rounded-full shadow-md">
-                        Cel mai ales
-                    </div>
-
-                    <div>
-                        <div class="flex items-center justify-between gap-2 mb-4">
-                            <span class="bg-indigo-500/20 text-indigo-300 text-xs font-bold px-3 py-1 rounded-full">Livrare în 48h</span>
-                        </div>
-                        <h3 class="text-2xl font-extrabold text-white">Business Complet</h3>
-                        <p class="text-slate-300 text-sm mt-1">Pentru firme care vor o imagine completă, galerie foto și SEO local.</p>
-
-                        <div class="my-6 pb-6 border-b border-indigo-500/20">
-                            <div class="flex items-baseline gap-2">
-                                <span class="text-3xl sm:text-4xl font-black text-white">950</span>
-                                <span class="text-slate-300 font-semibold">lei (plată unică)</span>
-                            </div>
-                        </div>
-
-                        <ul class="space-y-3.5 text-sm text-slate-200 mb-8">
-                            <li class="flex items-start gap-3">
-                                <span class="text-emerald-400 font-bold mt-0.5">✓</span>
-                                <span><strong>Tot ce include pachetul Start Local</strong></span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <span class="text-emerald-400 font-bold mt-0.5">✓</span>
-                                <span>Site multi-secțiune (Galerie foto lucrări, Recenzii, Întrebări frecvente)</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <span class="text-emerald-400 font-bold mt-0.5">✓</span>
-                                <span><strong>Formular rapid de cerere ofertă / programare</strong></span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <span class="text-emerald-400 font-bold mt-0.5">✓</span>
-                                <span><strong>SEO Local de bază</strong> (cuvinte cheie pentru orașul și nișa ta)</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <span class="text-emerald-400 font-bold mt-0.5">✓</span>
-                                <span>Conectare domeniu propriu (<code class="text-indigo-300">.ro</code> / <code class="text-indigo-300">.com</code>) și certificat SSL</span>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <button onclick="selectPackage('Business Complet')" class="w-full py-4 px-5 rounded-2xl bg-indigo-600 hover:bg-indigo-500 text-white font-extrabold text-sm shadow-lg shadow-indigo-600/30 transition cursor-pointer">
-                        Alege Business Complet →
-                    </button>
-                </div>
-
-                <!-- Pachet 3: Mentenanță & Update -->
-                <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-8 flex flex-col justify-between hover:border-slate-700 transition">
-                    <div>
-                        <div class="flex items-center justify-between gap-2 mb-4">
-                            <span class="bg-emerald-500/15 text-emerald-400 text-xs font-bold px-3 py-1 rounded-full">Opțional</span>
-                        </div>
-                        <h3 class="text-2xl font-extrabold text-white">Mentenanță & Update</h3>
-                        <p class="text-slate-400 text-sm mt-1">Tu îți vezi de clienți, iar noi ne ocupăm ca site-ul și harta să fie mereu la zi.</p>
-
-                        <div class="my-6 pb-6 border-b border-slate-800">
-                            <div class="flex items-baseline gap-2">
-                                <span class="text-3xl sm:text-4xl font-black text-white">120</span>
-                                <span class="text-slate-400 font-semibold">lei / lună</span>
-                            </div>
-                        </div>
-
-                        <ul class="space-y-3.5 text-sm text-slate-300 mb-8">
-                            <li class="flex items-start gap-3">
-                                <span class="text-emerald-400 font-bold mt-0.5">✓</span>
-                                <span>Actualizări lunare de <strong>prețuri, oferte și poze noi</strong></span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <span class="text-emerald-400 font-bold mt-0.5">✓</span>
-                                <span>Monitorizare tehnică permanentă și backup-uri de siguranță</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <span class="text-emerald-400 font-bold mt-0.5">✓</span>
-                                <span>Postări și actualizări periodice pe profilul <strong>Google Maps</strong></span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <span class="text-emerald-400 font-bold mt-0.5">✓</span>
-                                <span>Suport prioritar pe email ori de câte ori ai nevoie de o modificare</span>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <button onclick="selectPackage('Mentenanta')" class="w-full py-3.5 px-5 rounded-2xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-sm transition cursor-pointer">
-                        Solicită Mentenanță →
-                    </button>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- 4. DE CE SĂ NE ALEGI -->
-    <section id="avantaje" class="py-16 px-4 bg-slate-900/60 border-y border-slate-800/80">
-        <div class="max-w-5xl mx-auto">
-            <div class="text-center max-w-2xl mx-auto mb-12">
-                <span class="text-emerald-400 font-bold text-xs uppercase tracking-widest">Avantajul Nexus AI Studio</span>
-                <h2 class="text-3xl font-extrabold text-white mt-2">De ce contează un site rapid pentru firma ta</h2>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                <!-- Avantaj 1 -->
-                <div class="bg-slate-950/80 border border-slate-800 p-6 rounded-2xl flex items-start gap-4">
-                    <div class="w-12 h-12 rounded-2xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center shrink-0 text-xl font-bold">
-                        ⚡
-                    </div>
-                    <div>
-                        <h3 class="text-lg font-bold text-white">Livrare rapidă în 24–48 ore</h3>
-                        <p class="text-slate-400 text-sm mt-1 leading-relaxed">
-                            Folosim fluxuri moderne asistate de AI pentru a livra în 1–2 zile ceea ce o agenție clasică livrează în 3–4 săptămâni.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Avantaj 2 -->
-                <div class="bg-slate-950/80 border border-slate-800 p-6 rounded-2xl flex items-start gap-4">
-                    <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0 text-xl font-bold">
-                        📱
-                    </div>
-                    <div>
-                        <h3 class="text-lg font-bold text-white">Construit 90%+ pentru telefon</h3>
-                        <p class="text-slate-400 text-sm mt-1 leading-relaxed">
-                            Peste 85% dintre clienții locali caută servicii de pe mobil. Site-ul tău va avea butoane mari de apel și WhatsApp la îndemână.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Avantaj 3 -->
-                <div class="bg-slate-950/80 border border-slate-800 p-6 rounded-2xl flex items-start gap-4">
-                    <div class="w-12 h-12 rounded-2xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center shrink-0 text-xl font-bold">
-                        👀
-                    </div>
-                    <div>
-                        <h3 class="text-lg font-bold text-white">Vezi demo-ul înainte să plătești</h3>
-                        <p class="text-slate-400 text-sm mt-1 leading-relaxed">
-                            Nu cumperi „pe nevăzute”. Îți pregătim o schiță funcțională personalizată pe firma ta și decizi doar dacă îți place.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Avantaj 4 -->
-                <div class="bg-slate-950/80 border border-slate-800 p-6 rounded-2xl flex items-start gap-4">
-                    <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0 text-xl font-bold">
-                        💎
-                    </div>
-                    <div>
-                        <h3 class="text-lg font-bold text-white">Prețuri clare, fără surprize</h3>
-                        <p class="text-slate-400 text-sm mt-1 leading-relaxed">
-                            Știi exact cât costă din prima discuție. Fără comisioane ascunse și fără taxe lunare obligatorii dacă nu dorești mentenanță.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 5. PROCESUL ÎN 3 PAȘI SIMPLI -->
-    <section id="proces" class="py-16 px-4">
-        <div class="max-w-5xl mx-auto">
-            <div class="text-center max-w-2xl mx-auto mb-12">
-                <span class="text-indigo-400 font-bold text-xs uppercase tracking-widest">Simplu și Rapid</span>
-                <h2 class="text-3xl font-extrabold text-white mt-2">Cum lucrăm împreună în 3 pași</h2>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <!-- Pasul 1 -->
-                <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 relative">
-                    <div class="w-10 h-10 rounded-xl bg-indigo-600 text-white font-black flex items-center justify-center mb-4">1</div>
-                    <h3 class="text-xl font-bold text-white mb-2">Vedem afacerea ta</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Ne scrii pe email numele firmei, orașul și serviciile principale (sau ne trimiți linkul de Facebook / Google Maps).
-                    </p>
-                </div>
-
-                <!-- Pasul 2 -->
-                <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 relative">
-                    <div class="w-10 h-10 rounded-xl bg-indigo-600 text-white font-black flex items-center justify-center mb-4">2</div>
-                    <h3 class="text-xl font-bold text-white mb-2">Primești o mostră gratuită</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Îți pregătim o previzualizare personalizată pe telefon și calculator, ca să vezi exact cum va arăta site-ul tău.
-                    </p>
-                </div>
-
-                <!-- Pasul 3 -->
-                <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 relative">
-                    <div class="w-10 h-10 rounded-xl bg-emerald-500 text-slate-950 font-black flex items-center justify-center mb-4">3</div>
-                    <h3 class="text-xl font-bold text-white mb-2">Punem site-ul live în 24–48h</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Dacă îți place rezultatul, îl conectăm pe domeniul tău și îl legăm la profilul tău Google Maps. Ești gata de clienți noi!
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 6. CONTACT & GENERATOR CERERE OFERTĂ (contact@nexusaistudio.ro) -->
-    <section id="contact" class="py-16 px-4 bg-gradient-to-b from-slate-950 to-slate-900 border-t border-slate-800">
-        <div class="max-w-5xl mx-auto">
-            <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-10 shadow-2xl">
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-
-                    <!-- Coloana Stângă: Adresa de Email & Acțiuni Directe -->
-                    <div class="lg:col-span-5 space-y-6">
-                        <div>
-                            <span class="text-emerald-400 font-bold text-xs uppercase tracking-widest">Contact Direct</span>
-                            <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Hai să punem afacerea ta pe primul loc</h2>
-                            <p class="text-slate-400 text-sm mt-2 leading-relaxed">
-                                Scrie-ne direct pe email sau completează formularul alăturat. Răspundem în aceeași zi cu o propunere concretă pentru firma ta.
-                            </p>
-                        </div>
-
-                        <!-- Card Email Promintent -->
-                        <div class="bg-slate-950 border border-slate-800 rounded-2xl p-4 sm:p-5">
-                            <p class="text-xs text-slate-400 uppercase font-semibold mb-1.5">Adresa noastră oficială de email</p>
-                            <div class="flex items-center justify-between gap-2 bg-slate-900 border border-slate-800 rounded-xl px-3.5 py-3">
-                                <a href="mailto:contact@nexusaistudio.ro" class="text-indigo-400 hover:text-indigo-300 font-bold text-sm sm:text-base truncate">
-                                    contact@nexusaistudio.ro
-                                </a>
-                                <button onclick="copyEmailAddress()" id="copyEmailBtn" class="bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold px-3 py-1.5 rounded-lg transition shrink-0 cursor-pointer">
-                                    Copiază
-                                </button>
-                            </div>
-                            <p id="copyFeedback" class="text-emerald-400 text-xs mt-2 hidden font-medium">
-                                ✓ Adresa contact@nexusaistudio.ro a fost copiată!
-                            </p>
-
-                            <!-- Buton Direct Mailto (ASCII pur fara diacritice pentru Yahoo Mail / Gmail) -->
-                            <a href="mailto:contact@nexusaistudio.ro?subject=Solicitare%20oferta%20site%20web%20-%20Nexus%20AI%20Studio&body=Buna%20ziua%2C%0A%0AAs%20dori%20mai%20multe%20detalii%20si%20o%20mostra%20pentru%20afacerea%20mea%3A%0A-%20Nume%20firma%3A%20%0A-%20Oras%3A%20%0A-%20Domeniu%20de%20activitate%3A%20%0A%0AMultumesc!" class="mt-4 w-full inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-400 active:scale-[0.98] text-slate-950 font-extrabold text-sm py-3.5 px-4 rounded-xl transition shadow-md shadow-emerald-500/20">
-                                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                                    <rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-                                </svg>
-                                <span>Deschide Email & Scrie-ne</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Coloana Dreaptă: Formular Rapid de Generare Email -->
-                    <div class="lg:col-span-7 bg-slate-950/70 border border-slate-800 rounded-2xl p-5 sm:p-6">
-                        <h3 class="text-lg font-bold text-white mb-1">Cere o ofertă sau o mostră gratuită</h3>
-                        <p class="text-xs text-slate-400 mb-5">Completează datele de mai jos și îți pregătim instant emailul către <span class="text-slate-200 font-medium">contact@nexusaistudio.ro</span>.</p>
-
-                        <form id="inquiryForm" onsubmit="handleInquirySubmit(event)" class="space-y-4">
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                                <div>
-                                    <label for="bizName" class="block text-xs font-semibold text-slate-300 mb-1.5">Numele Firmei / Afacerii *</label>
-                                    <input type="text" id="bizName" required placeholder="Ex: Service Auto Rapid SRL" class="w-full rounded-xl bg-slate-900 border border-slate-800 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500">
-                                </div>
-                                <div>
-                                    <label for="bizCity" class="block text-xs font-semibold text-slate-300 mb-1.5">Orașul *</label>
-                                    <input type="text" id="bizCity" required placeholder="Ex: Cluj-Napoca / Brașov" class="w-full rounded-xl bg-slate-900 border border-slate-800 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500">
-                                </div>
-                            </div>
-
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                                <div>
-                                    <label for="bizPackage" class="block text-xs font-semibold text-slate-300 mb-1.5">Pachetul dorit</label>
-                                    <select id="bizPackage" class="w-full rounded-xl bg-slate-900 border border-slate-800 px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-indigo-500">
-                                        <option value="Mostra Gratuita (Vreau sa vad un demo)">Mostră Gratuită (Vreau să văd un demo)</option>
-                                        <option value="Start Local (Rapid) - 500 lei">Start Local (Rapid) — 500 lei</option>
-                                        <option value="Business Complet - 950 lei">Business Complet — 950 lei</option>
-                                        <option value="Mentenanta & Update - 120 lei/luna">Mentenanță & Update — 120 lei/lună</option>
-                                    </select>
-                                </div>
-                                <div>
-                                    <label for="bizContact" class="block text-xs font-semibold text-slate-300 mb-1.5">Telefon sau Email de contact *</label>
-                                    <input type="text" id="bizContact" required placeholder="Ex: 0722 000 000" class="w-full rounded-xl bg-slate-900 border border-slate-800 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500">
-                                </div>
-                            </div>
-
-                            <div>
-                                <label for="bizDetails" class="block text-xs font-semibold text-slate-300 mb-1.5">Cu ce se ocupă firma ta? (opțional)</label>
-                                <textarea id="bizDetails" rows="2" placeholder="Ex: Vulcanizare și mecanică auto, sau link către pagina voastră de Facebook..." class="w-full rounded-xl bg-slate-900 border border-slate-800 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500"></textarea>
-                            </div>
-
-                            <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-indigo-600 hover:bg-indigo-500 active:scale-[0.98] text-white font-bold text-sm sm:text-base shadow-lg shadow-indigo-600/25 transition cursor-pointer">
-                                Trimite cererea către contact@nexusaistudio.ro →
-                            </button>
-                        </form>
-
-                        <!-- Cutie de confirmare / fallback copiere mesaj -->
-                        <div id="generatedEmailBox" class="hidden mt-4 p-4 rounded-xl bg-slate-900 border border-emerald-500/40">
-                            <p class="text-xs font-bold text-emerald-400 mb-2">✓ Mesajul a fost pregătit! Dacă nu s-a deschis automat aplicația de email, îl poți copia mai jos:</p>
-                            <textarea id="generatedEmailText" readonly rows="5" class="w-full rounded-lg bg-slate-950 border border-slate-800 p-2.5 text-xs text-slate-300 font-mono mb-2"></textarea>
-                            <button type="button" onclick="copyGeneratedInquiry()" id="copyInquiryBtn" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs px-3.5 py-2 rounded-lg transition cursor-pointer">
-                                Copiază mesajul pentru email
-                            </button>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer class="bg-slate-950 text-slate-500 py-8 px-4 border-t border-slate-900 text-center text-xs sm:text-sm">
-        <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
-            <p class="font-semibold text-slate-400">
-                © 2026 <span class="text-white">Nexus AI Studio</span> — Soluții Web & Google Maps pentru Afaceri Locale.
-            </p>
-            <a href="mailto:contact@nexusaistudio.ro" class="text-indigo-400 hover:text-indigo-300 font-medium">
-                contact@nexusaistudio.ro
+          <div class="mt-5 flex flex-wrap items-center justify-center gap-2 rounded-2xl border border-slate-800 bg-slate-950/70 p-3 text-xs sm:text-sm">
+            <span class="text-slate-400">Email oficial:</span>
+            <a href="mailto:contact@nexusaistudio.ro?subject=Solicitare%20oferta%20-%20Nexus%20AI%20Studio" class="font-semibold text-brand-400 hover:underline">
+              contact@nexusaistudio.ro
             </a>
+            <button
+              type="button"
+              id="copyEmailBtn"
+              class="rounded-lg border border-slate-700 bg-slate-800 px-2.5 py-1 text-xs font-medium text-slate-200 transition hover:bg-slate-700"
+            >
+              Copiază adresa
+            </button>
+            <span id="copyFeedback" class="hidden text-xs font-medium text-emerald-400">Copiat!</span>
+          </div>
+
+          <form id="offerForm" class="mt-6 space-y-4">
+            <div class="grid gap-4 sm:grid-cols-2">
+              <div>
+                <label for="companyName" class="block text-xs font-medium text-slate-300">Numele firmei / afacerii</label>
+                <input
+                  id="companyName"
+                  type="text"
+                  placeholder="Ex: Service Auto Rapid"
+                  class="mt-1.5 w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:border-brand-500 focus:outline-none"
+                />
+              </div>
+              <div>
+                <label for="cityName" class="block text-xs font-medium text-slate-300">Oraș / Zonă</label>
+                <input
+                  id="cityName"
+                  type="text"
+                  placeholder="Ex: Cluj-Napoca"
+                  class="mt-1.5 w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:border-brand-500 focus:outline-none"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label for="packageSelect" class="block text-xs font-medium text-slate-300">Pachetul dorit</label>
+              <select
+                id="packageSelect"
+                class="mt-1.5 w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-sm text-white focus:border-brand-500 focus:outline-none"
+              >
+                <option value="Start Local (500 lei)">Start Local — 500 lei</option>
+                <option value="Business Complet (950 lei)" selected>Business Complet — 950 lei</option>
+                <option value="Mentenanta & Update (120 lei/luna)">Mentenanță &amp; Update — 120 lei/lună</option>
+                <option value="Vreau o mostra / discutie rapida">Vreau o mostră / discuție rapidă</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="businessDetails" class="block text-xs font-medium text-slate-300">Cu ce se ocupă firma ta? (opțional)</label>
+              <textarea
+                id="businessDetails"
+                rows="3"
+                placeholder="Ex: Vulcanizare și mecanică auto, sau link către pagina voastră de Facebook..."
+                class="mt-1.5 w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:border-brand-500 focus:outline-none"
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="w-full rounded-xl bg-brand-600 px-5 py-3.5 text-sm font-semibold text-white shadow-lg shadow-brand-600/25 transition hover:bg-brand-500"
+            >
+              Trimite cererea către contact@nexusaistudio.ro →
+            </button>
+          </form>
         </div>
-    </footer>
+      </div>
+    </section>
+  </main>
 
-    <!-- JAVASCRIPT INTERACTIV -->
-    <script>
-        // Funcție de normalizare a diacriticelor în ASCII pur pentru linkurile mailto:
-        // Previne coruperea caracterelor (%4 / %8) în Yahoo Mail și clienții de email de pe Android/iOS
-        function stripDiacritics(str) {
-            return str
-                .replace(/[ăâ]/g, 'a')
-                .replace(/[ĂÂ]/g, 'A')
-                .replace(/[î]/g, 'i')
-                .replace(/[Î]/g, 'I')
-                .replace(/[șş]/g, 's')
-                .replace(/[ȘŞ]/g, 'S')
-                .replace(/[țţ]/g, 't')
-                .replace(/[ȚŢ]/g, 'T');
+  <footer class="border-t border-slate-800/80 bg-slate-950 px-4 py-8 text-center text-xs text-slate-400 sm:px-6">
+    <p>© 2026 Nexus AI Studio — Soluții Web &amp; Google Maps pentru Afaceri Locale.</p>
+    <p class="mt-1.5">
+      <a href="mailto:contact@nexusaistudio.ro" class="text-slate-300 hover:text-white">contact@nexusaistudio.ro</a>
+    </p>
+  </footer>
+
+  <script>
+    // Curata diacriticele pentru compatibilitate sigura cu mailto: pe aplicatiile mobile de email
+    function stripDiacritics(str) {
+      return String(str || '')
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/[ăâ]/g, 'a')
+        .replace(/[ĂÂ]/g, 'A')
+        .replace(/[î]/g, 'i')
+        .replace(/[Î]/g, 'I')
+        .replace(/[șş]/g, 's')
+        .replace(/[ȘŞ]/g, 'S')
+        .replace(/[țţ]/g, 't')
+        .replace(/[ȚŢ]/g, 'T');
+    }
+
+    const packageSelect = document.getElementById('packageSelect');
+
+    document.querySelectorAll('[data-select-package]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const chosen = btn.getAttribute('data-select-package');
+        if (chosen && packageSelect) {
+          packageSelect.value = chosen;
         }
-
-        // Funcție universală de copiere în clipboard (compatibilă iFrame / mobil)
-        function fallbackCopyText(text) {
-            const tempInput = document.createElement('textarea');
-            tempInput.value = text;
-            tempInput.style.position = 'fixed';
-            tempInput.style.opacity = '0';
-            document.body.appendChild(tempInput);
-            tempInput.select();
-            try {
-                document.execCommand('copy');
-            } catch (err) {
-                console.error('Eroare la copiere:', err);
-            }
-            document.body.removeChild(tempInput);
+        const contactSection = document.getElementById('contact');
+        if (contactSection) {
+          contactSection.scrollIntoView({ behavior: 'smooth' });
         }
+      });
+    });
 
-        // Copiere adresă contact@nexusaistudio.ro
-        function copyEmailAddress() {
-            const email = 'contact@nexusaistudio.ro';
-            fallbackCopyText(email);
-
-            const btn = document.getElementById('copyEmailBtn');
-            const feedback = document.getElementById('copyFeedback');
-            btn.textContent = 'Copiat!';
-            btn.classList.add('bg-emerald-600');
-            feedback.classList.remove('hidden');
-
-            setTimeout(() => {
-                btn.textContent = 'Copiază';
-                btn.classList.remove('bg-emerald-600');
-                feedback.classList.add('hidden');
-            }, 3000);
+    const copyEmailBtn = document.getElementById('copyEmailBtn');
+    const copyFeedback = document.getElementById('copyFeedback');
+    if (copyEmailBtn) {
+      copyEmailBtn.addEventListener('click', async () => {
+        const email = 'contact@nexusaistudio.ro';
+        try {
+          await navigator.clipboard.writeText(email);
+        } catch (err) {
+          const temp = document.createElement('textarea');
+          temp.value = email;
+          document.body.appendChild(temp);
+          temp.select();
+          document.execCommand('copy');
+          document.body.removeChild(temp);
         }
-
-        // Selectare pachet din carduri și derulare lină la formular
-        function selectPackage(packageKey) {
-            const selectEl = document.getElementById('bizPackage');
-            for (let i = 0; i < selectEl.options.length; i++) {
-                if (selectEl.options[i].value.toLowerCase().includes(packageKey.toLowerCase())) {
-                    selectEl.selectedIndex = i;
-                    break;
-                }
-            }
-            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
-            setTimeout(() => {
-                document.getElementById('bizName').focus();
-            }, 500);
+        if (copyFeedback) {
+          copyFeedback.classList.remove('hidden');
+          setTimeout(() => copyFeedback.classList.add('hidden'), 2000);
         }
+      });
+    }
 
-        // Procesare formular cerere ofertă -> generează mailto ASCII pur (fara diacritice)
-        function handleInquirySubmit(event) {
-            event.preventDefault();
+    const offerForm = document.getElementById('offerForm');
+    if (offerForm) {
+      offerForm.addEventListener('submit', (e) => {
+        e.preventDefault();
 
-            // Curățăm eventualele diacritice introduse de utilizator în câmpuri
-            const bizName = stripDiacritics(document.getElementById('bizName').value.trim());
-            const bizCity = stripDiacritics(document.getElementById('bizCity').value.trim());
-            const bizPackage = stripDiacritics(document.getElementById('bizPackage').value);
-            const bizContact = stripDiacritics(document.getElementById('bizContact').value.trim());
-            const bizDetails = stripDiacritics(document.getElementById('bizDetails').value.trim());
+        const company = stripDiacritics(document.getElementById('companyName')?.value.trim()) || 'Necompletat';
+        const city = stripDiacritics(document.getElementById('cityName')?.value.trim()) || 'Necompletat';
+        const pkg = stripDiacritics(packageSelect?.value || 'Business Complet');
+        const details = stripDiacritics(document.getElementById('businessDetails')?.value.trim()) || 'Fara detalii suplimentare';
 
-            const subject = `Cerere oferta / mostra: ${bizName} (${bizCity})`;
-            const body = `Buna ziua, Nexus AI Studio!\n\nDoresc mai multe detalii pentru afacerea mea:\n- Nume firma: ${bizName}\n- Oras: ${bizCity}\n- Pachet ales: ${bizPackage}\n- Date contact: ${bizContact}\n${bizDetails ? `- Detalii suplimentare: ${bizDetails}\n` : ''}\nAstept raspunsul dumneavoastra. Multumesc!`;
+        const subject = stripDiacritics(`Solicitare oferta (${pkg}) - ${company}`);
+        const bodyLines = [
+          'Buna ziua,',
+          '',
+          'As dori mai multe detalii despre serviciile Nexus AI Studio:',
+          `- Firma: ${company}`,
+          `- Oras / Zona: ${city}`,
+          `- Pachet selectat: ${pkg}`,
+          `- Detalii activitate: ${details}`,
+          '',
+          'Multumesc!'
+        ];
 
-            // Afișăm și cutia cu mesajul pregătit pentru copiere manuală
-            const box = document.getElementById('generatedEmailBox');
-            const textArea = document.getElementById('generatedEmailText');
-            textArea.value = `Catre: contact@nexusaistudio.ro\nSubiect: ${subject}\n\n${body}`;
-            box.classList.remove('hidden');
+        const mailtoUrl =
+          'mailto:contact@nexusaistudio.ro' +
+          '?subject=' + encodeURIComponent(subject) +
+          '&body=' + encodeURIComponent(bodyLines.join('\n'));
 
-            // Deschidem clientul implicit de email cu encodeURIComponent aplicat o singura data pe ASCII pur
-            const mailtoUrl = `mailto:contact@nexusaistudio.ro?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-            window.location.href = mailtoUrl;
-        }
-
-        // Copiere mesaj generat din formular
-        function copyGeneratedInquiry() {
-            const text = document.getElementById('generatedEmailText').value;
-            fallbackCopyText(text);
-            const btn = document.getElementById('copyInquiryBtn');
-            btn.textContent = '✓ Copiat!';
-            setTimeout(() => {
-                btn.textContent = 'Copiază mesajul pentru email';
-            }, 2500);
-        }
-    </script>
+        window.location.href = mailtoUrl;
+      });
+    }
+  </script>
 </body>
 </html>
