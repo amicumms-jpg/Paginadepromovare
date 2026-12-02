@@ -69,7 +69,7 @@
             <!-- Badge -->
             <div class="inline-flex items-center gap-2 bg-slate-900 border border-slate-800 text-emerald-400 text-xs sm:text-sm font-semibold px-4 py-1.5 rounded-full mb-6 shadow-sm">
                 <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                <span>Livrare în 24–48 de ore • Fără costuri ascunse de agenție</span>
+                <span>Livrare în 24–48 de ore • Optimizat 100% pentru mobil</span>
             </div>
 
             <!-- Titlu Principal -->
@@ -127,18 +127,18 @@
             <!-- Grid Carduri Pachete -->
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
 
-                <!-- Pachet 1: Start Local -->
+                <!-- Pachet 1: Start Local (Rapid) -->
                 <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-8 flex flex-col justify-between hover:border-slate-700 transition">
                     <div>
                         <div class="flex items-center justify-between gap-2 mb-4">
                             <span class="bg-slate-800 text-slate-300 text-xs font-bold px-3 py-1 rounded-full">Livrare în 24h</span>
                         </div>
-                        <h3 class="text-2xl font-extrabold text-white">Start Local</h3>
+                        <h3 class="text-2xl font-extrabold text-white">Start Local (Rapid)</h3>
                         <p class="text-slate-400 text-sm mt-1">Ideal pentru meseriași, service-uri, saloane și servicii rapide.</p>
 
                         <div class="my-6 pb-6 border-b border-slate-800">
                             <div class="flex items-baseline gap-2">
-                                <span class="text-3xl sm:text-4xl font-black text-white">400 – 600</span>
+                                <span class="text-3xl sm:text-4xl font-black text-white">500</span>
                                 <span class="text-slate-400 font-semibold">lei (plată unică)</span>
                             </div>
                         </div>
@@ -184,7 +184,7 @@
 
                         <div class="my-6 pb-6 border-b border-indigo-500/20">
                             <div class="flex items-baseline gap-2">
-                                <span class="text-3xl sm:text-4xl font-black text-white">800 – 1.200</span>
+                                <span class="text-3xl sm:text-4xl font-black text-white">950</span>
                                 <span class="text-slate-300 font-semibold">lei (plată unică)</span>
                             </div>
                         </div>
@@ -229,7 +229,7 @@
 
                         <div class="my-6 pb-6 border-b border-slate-800">
                             <div class="flex items-baseline gap-2">
-                                <span class="text-3xl sm:text-4xl font-black text-white">100 – 150</span>
+                                <span class="text-3xl sm:text-4xl font-black text-white">120</span>
                                 <span class="text-slate-400 font-semibold">lei / lună</span>
                             </div>
                         </div>
@@ -268,7 +268,7 @@
         <div class="max-w-5xl mx-auto">
             <div class="text-center max-w-2xl mx-auto mb-12">
                 <span class="text-emerald-400 font-bold text-xs uppercase tracking-widest">Avantajul Nexus AI Studio</span>
-                <h2 class="text-3xl font-extrabold text-white mt-2">De ce lucrează firmele locale cu noi</h2>
+                <h2 class="text-3xl font-extrabold text-white mt-2">De ce contează un site rapid pentru firma ta</h2>
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
@@ -429,9 +429,9 @@
                                     <label for="bizPackage" class="block text-xs font-semibold text-slate-300 mb-1.5">Pachetul dorit</label>
                                     <select id="bizPackage" class="w-full rounded-xl bg-slate-900 border border-slate-800 px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-indigo-500">
                                         <option value="Mostra Gratuita (Vreau sa vad un demo)">Mostră Gratuită (Vreau să văd un demo)</option>
-                                        <option value="Start Local (400-600 lei)">Start Local (400–600 lei)</option>
-                                        <option value="Business Complet (800-1.200 lei)">Business Complet (800–1.200 lei)</option>
-                                        <option value="Mentenanta & Update (100-150 lei/luna)">Mentenanță & Update (100–150 lei/lună)</option>
+                                        <option value="Start Local (Rapid) - 500 lei">Start Local (Rapid) — 500 lei</option>
+                                        <option value="Business Complet - 950 lei">Business Complet — 950 lei</option>
+                                        <option value="Mentenanta & Update - 120 lei/luna">Mentenanță & Update — 120 lei/lună</option>
                                     </select>
                                 </div>
                                 <div>
@@ -465,86 +465,11 @@
         </div>
     </section>
 
-    <!-- 7. SECȚIUNE UTILĂ PENTRU TINE: MODELE DE EMAIL DE TRIMIS LA FIRME -->
-    <section class="py-10 px-4 border-t border-slate-900 bg-slate-950">
-        <div class="max-w-4xl mx-auto">
-            <div class="bg-slate-900/70 border border-slate-800 rounded-2xl overflow-hidden">
-                <button onclick="toggleOutreachHelper()" class="w-full px-5 py-4 flex items-center justify-between text-left hover:bg-slate-900 transition cursor-pointer">
-                    <div class="flex items-center gap-3">
-                        <span class="bg-indigo-500/20 text-indigo-400 text-xs font-bold px-2.5 py-1 rounded-lg">Ghid Trimitere Email</span>
-                        <span class="text-sm sm:text-base font-bold text-slate-200">Modele de email gata de trimis către firmele locale</span>
-                    </div>
-                    <span id="outreachArrow" class="text-slate-400 text-sm font-bold">Deschide ▼</span>
-                </button>
-
-                <div id="outreachContent" class="hidden px-5 pb-5 pt-2 border-t border-slate-800/80 space-y-5">
-                    <p class="text-xs sm:text-sm text-slate-400">
-                        Folosește textele de mai jos când trimiți emailuri de pe <strong class="text-slate-200">contact@nexusaistudio.ro</strong> către afacerile găsite pe Google Maps. Înlocuiește doar <code class="text-indigo-300">[Numele Firmei]</code>, <code class="text-indigo-300">[Oraș]</code> și linkul tău de Vercel:
-                    </p>
-
-                    <!-- Model 1: Firme fără site -->
-                    <div class="bg-slate-950 border border-slate-800 rounded-xl p-4 space-y-3">
-                        <div class="flex items-center justify-between border-b border-slate-800 pb-2">
-                            <span class="text-xs font-bold text-emerald-400 uppercase">Model 1 — Firme de pe Google Maps fără site web</span>
-                            <button onclick="copyText('outreachSubject1', this)" class="text-xs bg-slate-800 hover:bg-slate-700 text-white px-2.5 py-1 rounded-md cursor-pointer">Copiază subiectul</button>
-                        </div>
-                        <p id="outreachSubject1" class="text-sm font-semibold text-white">Propunere site web & vizibilitate Google Maps pentru [Numele Firmei]</p>
-
-                        <div class="flex items-center justify-between border-b border-slate-800 pb-2 pt-2">
-                            <span class="text-xs text-slate-400">Textul emailului:</span>
-                            <button onclick="copyText('outreachBody1', this)" class="text-xs bg-indigo-600 hover:bg-indigo-500 text-white font-semibold px-3 py-1 rounded-md cursor-pointer">Copiază textul</button>
-                        </div>
-                        <pre id="outreachBody1" class="text-xs sm:text-sm text-slate-300 whitespace-pre-wrap font-sans leading-relaxed">Bună ziua,
-
-V-am găsit profilul pe Google Maps și am observat că aveți recenzii foarte bune în [Oraș], însă nu aveți încă o pagină web proprie unde clienții care vă caută de pe telefon să vă vadă rapid serviciile și să vă sune dintr-un click.
-
-La Nexus AI Studio ajutăm afacerile locale cu site-uri moderne, optimizate 100% pentru mobil și conectate la Google Maps, livrate în 24–48 de ore (pachete complete începând de la 400 lei, fără abonamente ascunse).
-
-Puteți vedea pachetele noastre aici: [LINK-UL TĂU VERCEL]
-
-Dacă doriți, vă putem pregăti o mostră gratuită personalizată pe firma dumneavoastră înainte de orice plată — este suficient să ne răspundeți la acest email.
-
-Cu respect,
-Echipa Nexus AI Studio
-contact@nexusaistudio.ro</pre>
-                    </div>
-
-                    <!-- Model 2: Firme cu site vechi sau doar pagină de Facebook -->
-                    <div class="bg-slate-950 border border-slate-800 rounded-xl p-4 space-y-3">
-                        <div class="flex items-center justify-between border-b border-slate-800 pb-2">
-                            <span class="text-xs font-bold text-indigo-400 uppercase">Model 2 — Firme care au doar pagină de Facebook sau site vechi</span>
-                            <button onclick="copyText('outreachSubject2', this)" class="text-xs bg-slate-800 hover:bg-slate-700 text-white px-2.5 py-1 rounded-md cursor-pointer">Copiază subiectul</button>
-                        </div>
-                        <p id="outreachSubject2" class="text-sm font-semibold text-white">Mai mulți clienți de pe mobil pentru [Numele Firmei]</p>
-
-                        <div class="flex items-center justify-between border-b border-slate-800 pb-2 pt-2">
-                            <span class="text-xs text-slate-400">Textul emailului:</span>
-                            <button onclick="copyText('outreachBody2', this)" class="text-xs bg-indigo-600 hover:bg-indigo-500 text-white font-semibold px-3 py-1 rounded-md cursor-pointer">Copiază textul</button>
-                        </div>
-                        <pre id="outreachBody2" class="text-xs sm:text-sm text-slate-300 whitespace-pre-wrap font-sans leading-relaxed">Bună ziua,
-
-Mulți clienți din [Oraș] caută servicii direct pe Google și nu au cont de Facebook sau nu vor să caute printre postări vechi pentru un număr de telefon.
-
-Am pregătit la Nexus AI Studio o soluție rapidă pentru afacerile locale: o pagină de prezentare modernă, gata în 24–48 de ore, cu buton direct de apel, WhatsApp, listă clară de servicii și integrare Google Maps.
-
-Detaliile și prețurile sunt disponibile aici: [LINK-UL TĂU VERCEL]
-
-Vă putem trimite o schiță gratuită adaptată pe [Numele Firmei] ca să vedeți cum ar arăta pe telefon. Spuneți-ne doar dacă doriți să o vedeți.
-
-Cu respect,
-Echipa Nexus AI Studio
-contact@nexusaistudio.ro</pre>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- FOOTER -->
     <footer class="bg-slate-950 text-slate-500 py-8 px-4 border-t border-slate-900 text-center text-xs sm:text-sm">
         <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
             <p class="font-semibold text-slate-400">
-                © <span id="yearNow"></span> <span class="text-white">Nexus AI Studio</span> — Soluții Web & Google Maps pentru Afaceri Locale.
+                © 2026 <span class="text-white">Nexus AI Studio</span> — Soluții Web & Google Maps pentru Afaceri Locale.
             </p>
             <a href="mailto:contact@nexusaistudio.ro" class="text-indigo-400 hover:text-indigo-300 font-medium">
                 contact@nexusaistudio.ro
@@ -554,9 +479,6 @@ contact@nexusaistudio.ro</pre>
 
     <!-- JAVASCRIPT INTERACTIV -->
     <script>
-        // Setare an curent în footer
-        document.getElementById('yearNow').textContent = new Date().getFullYear();
-
         // Funcție de normalizare a diacriticelor în ASCII pur pentru linkurile mailto:
         // Previne coruperea caracterelor (%4 / %8) în Yahoo Mail și clienții de email de pe Android/iOS
         function stripDiacritics(str) {
@@ -653,25 +575,6 @@ contact@nexusaistudio.ro</pre>
             btn.textContent = '✓ Copiat!';
             setTimeout(() => {
                 btn.textContent = 'Copiază mesajul pentru email';
-            }, 2500);
-        }
-
-        // Deschidere/închidere ghid modele email pentru proprietar
-        function toggleOutreachHelper() {
-            const content = document.getElementById('outreachContent');
-            const arrow = document.getElementById('outreachArrow');
-            content.classList.toggle('hidden');
-            arrow.textContent = content.classList.contains('hidden') ? 'Deschide ▼' : 'Închide ▲';
-        }
-
-        // Copiere text din secțiunea de ghid outreach
-        function copyText(elementId, buttonEl) {
-            const text = document.getElementById(elementId).innerText;
-            fallbackCopyText(text);
-            const originalText = buttonEl.textContent;
-            buttonEl.textContent = '✓ Copiat!';
-            setTimeout(() => {
-                buttonEl.textContent = originalText;
             }, 2500);
         }
     </script>
