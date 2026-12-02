@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://paginadepromovare.vercel.app/sitemap.xml
